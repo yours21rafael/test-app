@@ -2,7 +2,7 @@
 // Paste your Apps Script web app URL here (ends in /exec).
 // Leave it empty to run with built-in demo data.
 // ============================================================
-const API_URL = "";
+const API_URL = "https://script.google.com/macros/s/AKfycbyC9DgOOEGax0h_B2Fd7-A5hwtoP5VDj50aTFSjNyHoBLpx4i6ctIfllwhDRHHgr7xR/exec";
 
 const $ = (id) => document.getElementById(id);
 
