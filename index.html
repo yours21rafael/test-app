@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GitHub Pages Test App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>GitHub Pages Test App</h1>
+    <p id="status">Loading…</p>
+
+    <section>
+      <h2>1. Front end only (no backend)</h2>
+      <button id="btn-local">Click me</button>
+      <span id="local-result"></span>
+    </section>
+
+    <section>
+      <h2>2. Read data from Apps Script (GET)</h2>
+      <button id="btn-get">Load sales data</button>
+      <table id="data-table" hidden>
+        <thead><tr><th>Date</th><th>Store</th><th>Sales</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>3. Send data to Apps Script (POST)</h2>
+      <input id="note" placeholder="Type a note">
+      <button id="btn-post">Send</button>
+      <span id="post-result"></span>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
